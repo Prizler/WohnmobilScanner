@@ -6,6 +6,7 @@ import RealityKit
 struct SurfaceScanView: View {
     @EnvironmentObject var scanManager: ScanManager
     @State private var showExportSheet = false
+    @State private var showAIResults = false
     @State private var scanName = ""
     @State private var showNameInput = true
 
@@ -24,11 +25,25 @@ struct SurfaceScanView: View {
 
                 Spacer()
 
+                // Echtzeit-KI-Führung
+                if scanManager.scanState == .scanning && !scanManager.guidanceInstructions.isEmpty {
+                    GuidanceOverlayView(instructions: scanManager.guidanceInstructions)
+                }
+
                 // Coverage-Info
                 if scanManager.scanState == .scanning {
                     CoverageIndicator(
                         coverage: scanManager.qualityMetrics.coverageRatio,
                         uncoveredCount: scanManager.qualityMetrics.uncoveredRegions.count
+                    )
+                    .padding(.horizontal)
+                }
+
+                // KI-Fortschritt während Verarbeitung
+                if scanManager.scanState == .processing {
+                    AIProcessingCard(
+                        progress: scanManager.aiProcessingProgress,
+                        status: scanManager.aiProcessingStatus
                     )
                     .padding(.horizontal)
                 }
@@ -65,6 +80,9 @@ struct SurfaceScanView: View {
         }
         .sheet(isPresented: $showExportSheet) {
             ExportView()
+        }
+        .sheet(isPresented: $showAIResults) {
+            AIResultsView()
         }
     }
 }

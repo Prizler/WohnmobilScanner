@@ -43,6 +43,17 @@ struct ContentView: View {
                 }
 
                 NavigationLink {
+                    AIResultsView()
+                } label: {
+                    ScanModeButton(
+                        title: "KI-Analyse",
+                        subtitle: "Materialerkennung, Anomalien, Kanten, Reparatur",
+                        icon: "brain",
+                        color: .purple
+                    )
+                }
+
+                NavigationLink {
                     ExportListView()
                 } label: {
                     ScanModeButton(

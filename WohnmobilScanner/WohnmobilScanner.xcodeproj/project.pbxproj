@@ -21,6 +21,14 @@
 		A10012 /* FloorScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
 		A10013 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
 		A10014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A10015 /* SurfaceClassificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A10016 /* ScanGuidanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017; };
+		A10017 /* MeshHealingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018; };
+		A10018 /* DepthEnhancementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019; };
+		A10019 /* AnomalyDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020; };
+		A10020 /* EdgeRefinementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10021; };
+		A10021 /* AIResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10022; };
+		A10022 /* GuidanceOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10023; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -40,6 +48,14 @@
 		B10013 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
 		B10014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B10015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10016 /* SurfaceClassificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfaceClassificationService.swift; sourceTree = "<group>"; };
+		B10017 /* ScanGuidanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanGuidanceService.swift; sourceTree = "<group>"; };
+		B10018 /* MeshHealingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshHealingService.swift; sourceTree = "<group>"; };
+		B10019 /* DepthEnhancementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthEnhancementService.swift; sourceTree = "<group>"; };
+		B10020 /* AnomalyDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnomalyDetectionService.swift; sourceTree = "<group>"; };
+		B10021 /* EdgeRefinementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EdgeRefinementService.swift; sourceTree = "<group>"; };
+		B10022 /* AIResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIResultsView.swift; sourceTree = "<group>"; };
+		B10023 /* GuidanceOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidanceOverlayView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -126,8 +142,18 @@
 				G10009 /* Scanning */,
 				G10013 /* Floor */,
 				G10014 /* Export */,
+				G10015 /* AI */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		G10015 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				B10022 /* AIResultsView.swift */,
+				B10023 /* GuidanceOverlayView.swift */,
+			);
+			path = AI;
 			sourceTree = "<group>";
 		};
 		G10009 /* Scanning */ = {
@@ -151,6 +177,12 @@
 			isa = PBXGroup;
 			children = (
 				B10008 /* RidgeDetectionService.swift */,
+				B10016 /* SurfaceClassificationService.swift */,
+				B10017 /* ScanGuidanceService.swift */,
+				B10018 /* MeshHealingService.swift */,
+				B10019 /* DepthEnhancementService.swift */,
+				B10020 /* AnomalyDetectionService.swift */,
+				B10021 /* EdgeRefinementService.swift */,
 			);
 			path = AI;
 			sourceTree = "<group>";
@@ -261,6 +293,14 @@
 				A10011 /* SurfaceScanView.swift in Sources */,
 				A10012 /* FloorScanView.swift in Sources */,
 				A10013 /* ExportView.swift in Sources */,
+				A10015 /* SurfaceClassificationService.swift in Sources */,
+				A10016 /* ScanGuidanceService.swift in Sources */,
+				A10017 /* MeshHealingService.swift in Sources */,
+				A10018 /* DepthEnhancementService.swift in Sources */,
+				A10019 /* AnomalyDetectionService.swift in Sources */,
+				A10020 /* EdgeRefinementService.swift in Sources */,
+				A10021 /* AIResultsView.swift in Sources */,
+				A10022 /* GuidanceOverlayView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
